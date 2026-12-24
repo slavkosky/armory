@@ -9,3 +9,8 @@ For Arch based distributions:
 ```
 sudo pacman -S make clang vulkan-devel openssl libxi libxrandr libxcursor alsa-lib
 ```
+
+For Fedora based distributions:
+```
+sudo dnf install make clang vulkan-devel openssl libXi libXrandr libXcursor alsa-lib alsa-lib-devel
+```
